@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "Complete CRUD-based Student Management System in Python with JSON storage, report card generator, grade calculator, statistics, and interactive terminal interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

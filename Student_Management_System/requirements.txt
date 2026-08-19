@@ -1,0 +1,17 @@
+# Student Management System Dependencies
+# ---------------------------------------------
+# This project is intentionally developed using ONLY Python's built-in Standard Library!
+# No external pip packages are required to run this project.
+#
+# Python Standard Modules used:
+# - json         : JSON database serialization and file storage
+# - os           : Operating system interfaces, path validation, terminal screen clearing
+# - sys          : System-specific parameters and clean program exit
+# - re           : Regular expressions for email and phone validation
+# - datetime     : Timestamp generation for database backups and birthdate parsing
+# - shutil       : File copying utilities for database backup and restore operations
+# - csv          : Exporting and importing student data to/from CSV spreadsheets
+# - hashlib      : Secure SHA-256 password hashing for admin credentials
+#
+# Requirements:
+# Python >= 3.10
